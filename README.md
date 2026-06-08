@@ -1,16 +1,127 @@
-# React + Vite
+# SaaS Lead Management CRM (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend application built using React.js, Redux Toolkit (RTK Query), React Router, Axios, and React Toastify.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# GitHub Repository
 
-## React Compiler
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# Local Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 1. Clone Repository
+
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+
+cd frontend
+```
+
+## 2. Install Dependencies
+
+```bash
+npm install
+```
+
+## 3. Run Project
+
+```bash
+npm run dev
+```
+
+Frontend will start on:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+# Backend Requirement
+
+Before starting the frontend, make sure the backend server is running on:
+
+```bash
+http://localhost:9000
+```
+
+---
+
+# Default Super Admin Credentials
+
+```text
+Email: superadmin@gmail.com
+
+Password: 123456
+```
+
+---
+
+# Available Modules
+
+## Super Admin
+
+* Login
+* Create Plan
+* Update Plan
+* Delete Plan
+* View Plans
+* Create Tenant Admin
+* Update Tenant Admin
+* Delete Tenant Admin
+* View Tenant Admin
+
+## Admin
+
+* Create Staff
+* Update Staff
+* Delete Staff
+* View Staff
+* Create Lead
+* Update Lead
+* Delete Lead
+* View Lead
+
+## Staff
+
+* Create Lead
+* Update Lead
+* Delete Lead
+* View Lead
+
+---
+
+# Tech Stack
+
+* React.js
+* Redux Toolkit
+* RTK Query
+* React Router DOM
+* Axios
+* React Toastify
+* Inline CSS
+
+---
+
+# Run Commands
+
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+
+cd frontend
+
+npm install
+
+npm run dev
+```
+
+Application URL:
+
+```bash
+http://localhost:5173
+```

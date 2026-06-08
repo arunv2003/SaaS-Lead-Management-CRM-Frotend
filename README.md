@@ -19,7 +19,7 @@ git clone <YOUR_GITHUB_REPOSITORY_URL>
 ```bash
 git clone <YOUR_GITHUB_REPOSITORY_URL>
 
-cd frontend
+cd SaaS-Lead-Management-CRM-Frotend
 ```
 
 ## 2. Install Dependencies
